@@ -6,7 +6,7 @@
     <version>0.0.1-SNAPSHOT</version>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <groovy.version>4.0.24</groovy.version>
+        <groovy.version>4.0.28</groovy.version>
     </properties>
     <parent>
         <groupId>org.springframework.boot</groupId>
